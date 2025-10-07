@@ -122,13 +122,13 @@ $stmt = $dokter->readAll();
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="dokter.php" class="nav-link active">
-                        <i><img src="assets/icon-document.png" alt="Data dokter" width="20px"></i> Data dokter
+                    <a href="pasien.php" class="nav-link">
+                        <i><img src="assets/icon-document.png" alt="Data Pasien" width="20px"></i> Data Pasien
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="dokter.php" class="nav-link">
-                        <i><img src="assets/icon-doctor.png" alt="Data dokter" width="20px"></i> Data Dokter
+                    <a href="dokter.php" class="nav-link active">
+                        <i><img src="assets/icon-doctor.png" alt="Data Dokter" width="20px"></i> Data Dokter
                     </a>
                 </li>
                 <li class="nav-item">
@@ -247,7 +247,6 @@ $stmt = $dokter->readAll();
                                 <th>Jenis Kelamin</th>
                                 <th>Alamat</th>
                                 <th>No HP</th>
-                                <th>Tanggal</th>
                                 <th>Aksi</th>
                             </tr>
                         </thead>
